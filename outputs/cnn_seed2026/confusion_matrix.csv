@@ -1,0 +1,11 @@
+﻿true/pred,T-shirt/top,Trouser,Pullover,Dress,Coat,Sandal,Shirt,Sneaker,Bag,Ankle boot
+T-shirt/top,828,1,17,40,5,3,93,0,13,0
+Trouser,2,968,1,20,3,0,4,0,2,0
+Pullover,15,2,773,10,105,1,85,0,9,0
+Dress,32,13,13,868,32,2,37,0,3,0
+Coat,1,1,113,31,752,0,96,0,6,0
+Sandal,0,0,0,1,0,972,0,15,1,11
+Shirt,185,3,93,29,66,0,608,0,16,0
+Sneaker,0,0,0,0,0,52,0,905,0,43
+Bag,3,2,11,6,3,3,10,4,957,1
+Ankle boot,0,0,0,0,0,9,1,32,0,958

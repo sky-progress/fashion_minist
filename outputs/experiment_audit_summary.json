@@ -1,0 +1,10 @@
+{
+    "total_runs": 12,
+    "pass_runs": 6,
+    "warning_runs": 6,
+    "failed_runs": 0,
+    "all_required_runs_present": true,
+    "all_runs_strictly_passed": false,
+    "expected_data_split_seed": 42,
+    "audit_csv_path": "outputs\\experiment_audit.csv"
+}

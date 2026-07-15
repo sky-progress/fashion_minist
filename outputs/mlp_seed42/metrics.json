@@ -1,0 +1,13 @@
+{
+    "model_name": "mlp",
+    "train_seed": 42,
+    "data_split_seed": 42,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "num_epochs": 20,
+    "best_epoch": 19,
+    "best_val_accuracy": 0.8421666666666666,
+    "test_loss": 0.474272284078598,
+    "test_accuracy": 0.8328,
+    "device": "cuda"
+}

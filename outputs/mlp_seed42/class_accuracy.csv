@@ -1,0 +1,11 @@
+﻿class_index,class_name,correct,total,accuracy
+0,T-shirt/top,788,1000,0.788
+1,Trouser,943,1000,0.943
+2,Pullover,689,1000,0.689
+3,Dress,859,1000,0.859
+4,Coat,797,1000,0.797
+5,Sandal,903,1000,0.903
+6,Shirt,564,1000,0.564
+7,Sneaker,915,1000,0.915
+8,Bag,935,1000,0.935
+9,Ankle boot,935,1000,0.935

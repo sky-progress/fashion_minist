@@ -1,0 +1,7 @@
+﻿variant_name,model_name,optimizer_name,learning_rate,train_seed,parameter_count,accuracy,macro_precision,macro_recall,macro_f1,checkpoint_path
+full,cnn,adam,0.001,42,206922,0.9001,0.9001154976967477,0.9001,0.8998081624991898,outputs\cnn_adam_seed42\best_model.pt
+full,cnn,adam,0.001,123,206922,0.903,0.9032990066367252,0.903,0.9027513591110703,outputs\cnn_adam_seed123\best_model.pt
+full,cnn,adam,0.001,2026,206922,0.901,0.9008699737434667,0.901,0.9008695663215562,outputs\cnn_adam_seed2026\best_model.pt
+one_block,cnn_one_block,adam,0.001,42,101930,0.9057,0.9072198766764427,0.9057,0.9061188064145804,outputs\cnn_one_block_adam_seed42\best_model.pt
+one_block,cnn_one_block,adam,0.001,123,101930,0.9023,0.9032200365706969,0.9023,0.9025186459230878,outputs\cnn_one_block_adam_seed123\best_model.pt
+one_block,cnn_one_block,adam,0.001,2026,101930,0.9044,0.9042772339540153,0.9044,0.9039271556325699,outputs\cnn_one_block_adam_seed2026\best_model.pt

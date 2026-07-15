@@ -1,0 +1,12 @@
+{
+    "model_name": "cnn",
+    "optimizer_name": "adam",
+    "learning_rate": 0.001,
+    "train_seed": 2026,
+    "checkpoint_path": "outputs\\cnn_adam_seed2026\\best_model.pt",
+    "num_test_samples": 10000,
+    "overall_accuracy": 0.901,
+    "macro_precision": 0.9008699737434667,
+    "macro_recall": 0.901,
+    "macro_f1": 0.9008695663215562
+}

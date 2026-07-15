@@ -1,0 +1,13 @@
+﻿run_name,expected_model_name,expected_optimizer_name,expected_train_seed,run_dir_exists,checkpoint_exists,history_exists,metrics_exists,history_epochs,expected_epochs,best_epoch,best_val_accuracy,test_accuracy,metrics_model_name,metrics_optimizer_name,metrics_train_seed,metrics_data_split_seed,checkpoint_epoch,checkpoint_model_name,checkpoint_train_seed,status,issues,warnings
+mlp_seed42,mlp,sgd,42,True,True,True,True,20,20,19,0.8421666666666666,0.8328,mlp,,42,42,19,mlp,42,WARN,,metrics.json 未记录 optimizer_name | checkpoint 未记录 optimizer_name
+mlp_seed123,mlp,sgd,123,True,True,True,True,20,20,19,0.8398333333333333,0.8318,mlp,,123,42,19,mlp,123,WARN,,metrics.json 未记录 optimizer_name | checkpoint 未记录 optimizer_name
+mlp_seed2026,mlp,sgd,2026,True,True,True,True,20,20,18,0.8425,0.8318,mlp,,2026,42,18,mlp,2026,WARN,,metrics.json 未记录 optimizer_name | checkpoint 未记录 optimizer_name
+cnn_seed42,cnn,sgd,42,True,True,True,True,20,20,20,0.8635,0.8564,cnn,,42,42,20,cnn,42,WARN,,metrics.json 未记录 optimizer_name | checkpoint 未记录 optimizer_name
+cnn_seed123,cnn,sgd,123,True,True,True,True,20,20,18,0.8631666666666666,0.8597,cnn,,123,42,18,cnn,123,WARN,,metrics.json 未记录 optimizer_name | checkpoint 未记录 optimizer_name
+cnn_seed2026,cnn,sgd,2026,True,True,True,True,20,20,19,0.8641666666666666,0.8589,cnn,,2026,42,19,cnn,2026,WARN,,metrics.json 未记录 optimizer_name | checkpoint 未记录 optimizer_name
+cnn_adam_seed42,cnn,adam,42,True,True,True,True,20,20,10,0.9016666666666666,0.9001,cnn,adam,42,42,10,cnn,42,PASS,,
+cnn_adam_seed123,cnn,adam,123,True,True,True,True,20,20,17,0.9096666666666666,0.903,cnn,adam,123,42,17,cnn,123,PASS,,
+cnn_adam_seed2026,cnn,adam,2026,True,True,True,True,20,20,16,0.908,0.901,cnn,adam,2026,42,16,cnn,2026,PASS,,
+cnn_one_block_adam_seed42,cnn_one_block,adam,42,True,True,True,True,20,20,15,0.9115,0.9057,cnn_one_block,adam,42,42,15,cnn_one_block,42,PASS,,
+cnn_one_block_adam_seed123,cnn_one_block,adam,123,True,True,True,True,20,20,7,0.9098333333333334,0.9023,cnn_one_block,adam,123,42,7,cnn_one_block,123,PASS,,
+cnn_one_block_adam_seed2026,cnn_one_block,adam,2026,True,True,True,True,20,20,16,0.907,0.9044,cnn_one_block,adam,2026,42,16,cnn_one_block,2026,PASS,,

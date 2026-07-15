@@ -1,0 +1,12 @@
+{
+    "model_name": "cnn",
+    "optimizer_name": "sgd",
+    "learning_rate": 0.01,
+    "train_seed": 123,
+    "checkpoint_path": "outputs\\cnn_seed123\\best_model.pt",
+    "num_test_samples": 10000,
+    "overall_accuracy": 0.8597,
+    "macro_precision": 0.8602648753101445,
+    "macro_recall": 0.8597,
+    "macro_f1": 0.8595921410040199
+}

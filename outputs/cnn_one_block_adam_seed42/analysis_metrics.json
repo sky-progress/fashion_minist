@@ -1,0 +1,10 @@
+{
+    "model_name": "cnn_one_block",
+    "train_seed": 42,
+    "checkpoint_path": "outputs\\cnn_one_block_adam_seed42\\best_model.pt",
+    "num_test_samples": 10000,
+    "overall_accuracy": 0.9057,
+    "macro_precision": 0.9072198766764427,
+    "macro_recall": 0.9057000000000001,
+    "macro_f1": 0.9061188064145803
+}

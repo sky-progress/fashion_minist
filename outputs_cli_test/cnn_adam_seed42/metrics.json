@@ -1,0 +1,18 @@
+{
+    "run_name": "cnn_adam_seed42",
+    "model_name": "cnn",
+    "optimizer_name": "adam",
+    "learning_rate": 0.001,
+    "train_seed": 42,
+    "data_split_seed": 42,
+    "batch_size": 128,
+    "num_epochs": 1,
+    "parameter_count": 206922,
+    "trainable_parameter_count": 206922,
+    "best_epoch": 1,
+    "best_val_accuracy": 0.8508333333333333,
+    "test_loss": 0.4348104434967041,
+    "test_accuracy": 0.8441,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce GTX 1650 Ti"
+}

@@ -1,0 +1,14 @@
+{
+    "model_name": "cnn",
+    "train_seed": 123,
+    "data_split_seed": 42,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "num_epochs": 20,
+    "best_epoch": 17,
+    "best_val_accuracy": 0.9096666666666666,
+    "test_loss": 0.4551956888914108,
+    "test_accuracy": 0.903,
+    "device": "cuda",
+    "optimizer_name": "adam"
+}

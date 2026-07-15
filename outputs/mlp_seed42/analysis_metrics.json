@@ -1,0 +1,10 @@
+{
+    "model_name": "mlp",
+    "train_seed": 42,
+    "checkpoint_path": "outputs\\mlp_seed42\\best_model.pt",
+    "num_test_samples": 10000,
+    "overall_accuracy": 0.8328,
+    "macro_precision": 0.833271899692149,
+    "macro_recall": 0.8328,
+    "macro_f1": 0.8324320148147298
+}
